@@ -1,5 +1,6 @@
 # What Your Rice Cooker Has Been Waiting to Say
 
+![make.fun competition](https://make.fun/badge/u-mfnakmal-what-your-rice-cooker-has-been-waiting-to-252b2143.svg)
 ![rank](https://make.fun/badge/u-mfnakmal-what-your-rice-cooker-has-been-waiting-to-252b2143/berkahmuse/ricecooker1206-berkahmuse/rank.svg)
 ![reward](https://make.fun/badge/u-mfnakmal-what-your-rice-cooker-has-been-waiting-to-252b2143/berkahmuse/ricecooker1206-berkahmuse/reward.svg)
 
